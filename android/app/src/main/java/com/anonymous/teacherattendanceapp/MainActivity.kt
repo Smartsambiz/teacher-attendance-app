@@ -1,4 +1,4 @@
-package com.teacherattendanceapp
+package com.anonymous.teacherattendanceapp
 
 import android.os.Build
 import android.os.Bundle
